@@ -1,0 +1,27 @@
+"""Color palette and design tokens for G-Launcher & G-Craft."""
+
+# 60% Primary Background
+BG_PRIMARY = "#0E0B16"
+BG_DEEP = "#08060D"
+
+# 30% Panels and Cards
+BG_PANEL = "#1A1528"
+BG_PANEL_HOVER = "#231C36"
+BG_INPUT = "#130F1E"
+BORDER_SUBTLE = "#2D2445"
+
+# 10% Primary Accent
+ACCENT_PURPLE = "#8B5CF6"
+ACCENT_PURPLE_HOVER = "#7C3AED"
+ACCENT_MAGENTA = "#D946EF"
+ACCENT_GLOW = "#A855F7"
+
+# Text
+TEXT_PRIMARY = "#F8FAFC"
+TEXT_LAVENDER = "#C4B5FD"
+TEXT_MUTED = "#94A3B8"
+
+# Status
+SUCCESS = "#10B981"
+WARNING = "#F59E0B"
+ERROR = "#EF4444"
